@@ -92,9 +92,11 @@ The API tests are in `app/tests/Api/V1/` (`MembersTest.php`, `TodoListsTest.php`
 
 | File | Purpose |
 | --- | --- |
-| `Jenkinsfile` | Builds the application image and pushes it to Docker Hub |
+| `Jenkinsfile` | Builds the application image, pushes it to Docker Hub and starts the container |
 | `Jenkinsfile-Lab2`, `Jenkinsfile-Lab3` | Lab exercises: build and start the container; Lab3 also pushes the image to Docker Hub |
-| `Jenkinsfile-demo`, `Jenkinsfile_allinone`, `demo_jenkinsfile` | Full pipeline examples / template: start containers, install dependencies, set up `.env`, migrate, seed and run unit tests |
+| `Jenkinsfile_allinone` | Full pipeline: start containers, install dependencies, copy `.env`, migrate, seed and run unit tests |
+| `Jenkinsfile-demo` | Outline of the same stages; each stage only prints a message |
+| `demo_jenkinsfile` | Annotated template for writing your own pipeline |
 | `docker-compose-allinone.yml` | Older compose file with `ci4_service` / `ci4_DB` / `ci4_test_DB` service names (no Redis), used by `Jenkinsfile_allinone` |
 | `Dockerfile` | Copies `./app` into the `webdevops/php-nginx-dev:8.1` image |
 | `.github/workflows/main.yml` | Triggers a Jenkins job on every push |
